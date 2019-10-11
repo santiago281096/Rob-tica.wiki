@@ -1,1 +1,1 @@
-Welcome to the Rob-tica wiki!
+![](image/cod1.png)
